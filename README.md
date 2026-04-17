@@ -19,7 +19,7 @@ $ pip install -r requirements.txt
 
 Before training the LGA detector, the classification results from the three LGT detection methods are required.
 Please refer to the repositories below for the corresponding LGT detection methods. We have already executed these methods,
-and their classification results are available in the result_for_meta directory.
+and their classification results are available in the `result_for_meta` directory.
 
 > Text Fluoroscopy :
 > [https://github.com/Fish-and-Sheep/Text-Fluoroscopy](https://github.com/Fish-and-Sheep/Text-Fluoroscopy)
